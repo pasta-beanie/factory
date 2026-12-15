@@ -21,3 +21,9 @@ The first day of running as a factory, with several work streams going at once.
 - **A full round of the discussion tool:** 15 to 18 seconds with four models answering.
 - **Dropped today:** 1 restriction a builder added that nobody asked for.
 - **Lesson of the day:** an early job ran about thirty model runs one after another where a handful in parallel would have done. From now on every job states its model and effort up front, and a checker gets one pass and a time limit.
+
+## 15 December 2026
+
+- **Waste:** 67% of judged runs kept.
+- **Reputation:** 278.1k views in 30 days.
+- **Money:** 0 revenue from 0 sales in 30 days.
